@@ -1,0 +1,7 @@
+{
+  "name": "vivere-surface-catalogue-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Responsive VIVERE Surface 2026 collection and catalogue website"
+}
